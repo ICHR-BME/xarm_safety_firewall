@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="my_lab">
+    
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+    
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    
+    <include>
+      <name>my_desk</name>
+      <uri>/home/ian/xarm_safety_firewall/src/safety_environment/models/my_desk</uri>
+      <pose>0.040280 1.712542 -0.001565 1.569870 0.00 0.00</pose> 
+    </include>
+    
+    <include>
+      <name>bambu_printer</name>
+      <uri>/home/ian/xarm_safety_firewall/src/safety_environment/models/bambu_printer</uri>
+      <pose>0.478490 0.109757 0.938785 1.555313 0.000001 1.579574</pose> 
+    </include>
+
+  </world>
+</sdf>

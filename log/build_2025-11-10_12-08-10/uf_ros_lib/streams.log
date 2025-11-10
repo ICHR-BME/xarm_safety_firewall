@@ -1,0 +1,23 @@
+[0.330s] Invoking command in '/home/ian/xarm_safety_firewall/build/uf_ros_lib': PYTHONPATH=/home/ian/xarm_safety_firewall/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ian/xarm_safety_firewall/build/uf_ros_lib/build --no-deps symlink_data
+[0.457s] running develop
+[0.536s] running egg_info
+[0.537s] creating uf_ros_lib.egg-info
+[0.537s] writing uf_ros_lib.egg-info/PKG-INFO
+[0.537s] writing dependency_links to uf_ros_lib.egg-info/dependency_links.txt
+[0.537s] writing entry points to uf_ros_lib.egg-info/entry_points.txt
+[0.537s] writing requirements to uf_ros_lib.egg-info/requires.txt
+[0.537s] writing top-level names to uf_ros_lib.egg-info/top_level.txt
+[0.537s] writing manifest file 'uf_ros_lib.egg-info/SOURCES.txt'
+[0.538s] reading manifest file 'uf_ros_lib.egg-info/SOURCES.txt'
+[0.538s] writing manifest file 'uf_ros_lib.egg-info/SOURCES.txt'
+[0.539s] running build_ext
+[0.539s] Creating /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf-ros-lib.egg-link (link to .)
+[0.539s] 
+[0.539s] Installed /home/ian/xarm_safety_firewall/build/uf_ros_lib
+[0.540s] running symlink_data
+[0.540s] creating /home/ian/xarm_safety_firewall/install/uf_ros_lib/share/ament_index
+[0.540s] creating /home/ian/xarm_safety_firewall/install/uf_ros_lib/share/ament_index/resource_index
+[0.540s] creating /home/ian/xarm_safety_firewall/install/uf_ros_lib/share/ament_index/resource_index/packages
+[0.540s] symbolically linking /home/ian/xarm_safety_firewall/build/uf_ros_lib/resource/uf_ros_lib -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/share/ament_index/resource_index/packages
+[0.540s] symbolically linking /home/ian/xarm_safety_firewall/build/uf_ros_lib/package.xml -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/share/uf_ros_lib
+[0.556s] Invoked command in '/home/ian/xarm_safety_firewall/build/uf_ros_lib' returned '0': PYTHONPATH=/home/ian/xarm_safety_firewall/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/ian/xarm_safety_firewall/build/uf_ros_lib/build --no-deps symlink_data

@@ -1,0 +1,1 @@
+/home/ian/xarm_safety_firewall/build/xarm_msgs/ament_cmake_core/xarm_msgsConfig-version.cmake

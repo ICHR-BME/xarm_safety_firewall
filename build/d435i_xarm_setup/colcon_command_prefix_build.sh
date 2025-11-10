@@ -1,0 +1,5 @@
+# generated from colcon_core/shell/template/command_prefix.sh.em
+. "/home/ian/xarm_safety_firewall/install/xarm_description/share/xarm_description/package.sh"
+. "/home/ian/xarm_safety_firewall/install/xarm_msgs/share/xarm_msgs/package.sh"
+. "/home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/package.sh"
+. "/home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/package.sh"

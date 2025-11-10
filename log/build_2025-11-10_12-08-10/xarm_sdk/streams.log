@@ -1,0 +1,113 @@
+[0.012s] Invoking command in '/home/ian/xarm_safety_firewall/build/xarm_sdk': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ian/xarm_safety_firewall/src/xarm_ros2/xarm_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ian/xarm_safety_firewall/install/xarm_sdk
+[0.143s] -- The C compiler identification is GNU 11.4.0
+[0.153s] -- The CXX compiler identification is GNU 11.4.0
+[0.158s] -- Detecting C compiler ABI info
+[0.205s] -- Detecting C compiler ABI info - done
+[0.209s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.209s] -- Detecting C compile features
+[0.209s] -- Detecting C compile features - done
+[0.211s] -- Detecting CXX compiler ABI info
+[0.256s] -- Detecting CXX compiler ABI info - done
+[0.260s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.261s] -- Detecting CXX compile features
+[0.261s] -- Detecting CXX compile features - done
+[0.262s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.348s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.385s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.451s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.505s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.510s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.510s] -- Configured cppcheck include dirs: /home/ian/xarm_safety_firewall/src/xarm_ros2/xarm_sdk/cxx/include
+[0.510s] -- Configured cppcheck exclude dirs and/or files: 
+[0.516s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.516s] -- Configured cpplint exclude dirs and/or files: 
+[0.518s] -- Added test 'lint_cmake' to check CMake code style
+[0.523s] -- Added test 'uncrustify' to check C / C++ code style
+[0.523s] -- Configured uncrustify additional arguments: 
+[0.524s] -- Added test 'xmllint' to check XML markup files
+[0.525s] -- Configuring done
+[0.529s] -- Generating done
+[0.530s] -- Build files have been written to: /home/ian/xarm_safety_firewall/build/xarm_sdk
+[0.533s] Invoked command in '/home/ian/xarm_safety_firewall/build/xarm_sdk' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ian/xarm_safety_firewall/src/xarm_ros2/xarm_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ian/xarm_safety_firewall/install/xarm_sdk
+[0.534s] Invoking command in '/home/ian/xarm_safety_firewall/build/xarm_sdk': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ian/xarm_safety_firewall/build/xarm_sdk -- -j24 -l24
+[0.564s] [  3%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/serial/impl/list_ports/list_ports_linux.cc.o[0m
+[0.564s] [  6%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/serial/impl/unix.cc.o[0m
+[0.564s] [  9%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/common/queue_memcpy.cc.o[0m
+[0.564s] [ 12%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/common/crc16.cc.o[0m
+[0.567s] [ 15%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/serial/serial.cc.o[0m
+[0.567s] [ 21%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/serial/impl/list_ports/list_ports_osx.cc.o[0m
+[0.567s] [ 21%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/serial/impl/list_ports/list_ports_win.cc.o[0m
+[0.567s] [ 25%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/serial/impl/win.cc.o[0m
+[0.567s] [ 28%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/instruction/uxbus_cmd_ser.cc.o[0m
+[0.567s] [ 37%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/port/socket.cc.o[0m
+[0.567s] [ 37%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/port/ser.cc.o[0m
+[0.567s] [ 37%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/report_data.cc.o[0m
+[0.567s] [ 40%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_api.cc.o[0m
+[0.567s] [ 46%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/instruction/uxbus_cmd.cc.o[0m
+[0.567s] [ 46%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/connect.cc.o[0m
+[0.567s] [ 50%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/os/network.cc.o[0m
+[0.567s] [ 53%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/debug/debug_print.cc.o[0m
+[0.567s] [ 56%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/core/instruction/uxbus_cmd_tcp.cc.o[0m
+[0.574s] [ 59%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_bio.cc.o[0m
+[0.574s] [ 62%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_events.cc.o[0m
+[0.574s] [ 65%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_ft_sensor.cc.o[0m
+[0.576s] [ 68%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_gpio.cc.o[0m
+[0.578s] [ 71%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_gripper.cc.o[0m
+[0.578s] [ 75%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_linear_motor.cc.o[0m
+[0.581s] [ 78%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_modbus_tcp.cc.o[0m
+[0.582s] [ 81%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_motion.cc.o[0m
+[0.583s] [ 84%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_params.cc.o[0m
+[0.607s] [ 87%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_record.cc.o[0m
+[0.622s] [ 90%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_report.cc.o[0m
+[0.817s] [ 93%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_robotiq.cc.o[0m
+[0.876s] [ 96%] [32mBuilding CXX object CMakeFiles/xarm_cxx_sdk.dir/cxx/src/xarm/wrapper/xarm_servo.cc.o[0m
+[2.685s] [100%] [32m[1mLinking CXX shared library libxarm_cxx_sdk.so[0m
+[2.819s] [100%] Built target xarm_cxx_sdk
+[2.827s] Invoked command in '/home/ian/xarm_safety_firewall/build/xarm_sdk' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ian/xarm_safety_firewall/build/xarm_sdk -- -j24 -l24
+[2.829s] Invoking command in '/home/ian/xarm_safety_firewall/build/xarm_sdk': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ian/xarm_safety_firewall/build/xarm_sdk
+[2.834s] -- Install configuration: ""
+[2.834s] -- Execute custom install script
+[2.834s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/environment/library_path.sh
+[2.841s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/environment/library_path.dsv
+[2.847s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/serial/impl/unix.h
+[2.854s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/serial/impl/win.h
+[2.859s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/serial/serial.h
+[2.866s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/serial/v8stdint.h
+[2.871s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/common/crc16.h
+[2.878s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/common/data_type.h
+[2.883s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/common/queue_memcpy.h
+[2.890s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/connect.h
+[2.896s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/debug/debug_print.h
+[2.903s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/instruction/servo3_config.h
+[2.909s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/instruction/uxbus_cmd.h
+[2.915s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/instruction/uxbus_cmd_config.h
+[2.920s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/instruction/uxbus_cmd_ser.h
+[2.927s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/instruction/uxbus_cmd_tcp.h
+[2.932s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/os/bak/thread.h
+[2.938s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/os/network.h
+[2.944s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/port/ser.h
+[2.951s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/port/socket.h
+[2.956s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/report_data.h
+[2.963s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/core/xarm_config.h
+[2.968s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/wrapper/common/timer.h
+[2.973s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/wrapper/common/utils.h
+[2.979s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/cxx/include/xarm/wrapper/xarm_api.h
+[2.986s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/lib/libxarm_cxx_sdk.so
+[2.992s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/ament_index/resource_index/package_run_dependencies/xarm_sdk
+[2.999s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/ament_index/resource_index/parent_prefix_path/xarm_sdk
+[3.005s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/environment/ament_prefix_path.sh
+[3.011s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/environment/ament_prefix_path.dsv
+[3.017s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/environment/path.sh
+[3.023s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/environment/path.dsv
+[3.028s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/local_setup.bash
+[3.036s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/local_setup.sh
+[3.041s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/local_setup.zsh
+[3.047s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/local_setup.dsv
+[3.053s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/package.dsv
+[3.060s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/ament_index/resource_index/packages/xarm_sdk
+[3.066s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/cmake/ament_cmake_export_libraries-extras.cmake
+[3.071s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.076s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/cmake/xarm_sdkConfig.cmake
+[3.083s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/cmake/xarm_sdkConfig-version.cmake
+[3.088s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/package.xml
+[3.097s] Invoked command in '/home/ian/xarm_safety_firewall/build/xarm_sdk' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ian/xarm_safety_firewall/build/xarm_sdk

@@ -1,0 +1,61 @@
+[0.345s] Invoking command in '/home/ian/xarm_safety_firewall/build/uf_ros_lib': PYTHONPATH=/home/ian/xarm_safety_firewall/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/ian/xarm_safety_firewall/build/uf_ros_lib/build
+[0.472s] running develop
+[0.546s] Removing /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf-ros-lib.egg-link (link to .)
+[0.560s] Invoked command in '/home/ian/xarm_safety_firewall/build/uf_ros_lib' returned '0': PYTHONPATH=/home/ian/xarm_safety_firewall/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/ian/xarm_safety_firewall/build/uf_ros_lib/build
+[0.562s] Invoking command in '/home/ian/xarm_safety_firewall/src/xarm_ros2/uf_ros_lib': PYTHONPATH=/home/ian/xarm_safety_firewall/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/uf_ros_lib build --build-base /home/ian/xarm_safety_firewall/build/uf_ros_lib/build install --record /home/ian/xarm_safety_firewall/build/uf_ros_lib/install.log --single-version-externally-managed install_data --force
+[0.676s] running egg_info
+[0.677s] writing ../../../build/uf_ros_lib/uf_ros_lib.egg-info/PKG-INFO
+[0.677s] writing dependency_links to ../../../build/uf_ros_lib/uf_ros_lib.egg-info/dependency_links.txt
+[0.677s] writing entry points to ../../../build/uf_ros_lib/uf_ros_lib.egg-info/entry_points.txt
+[0.677s] writing requirements to ../../../build/uf_ros_lib/uf_ros_lib.egg-info/requires.txt
+[0.677s] writing top-level names to ../../../build/uf_ros_lib/uf_ros_lib.egg-info/top_level.txt
+[0.678s] reading manifest file '../../../build/uf_ros_lib/uf_ros_lib.egg-info/SOURCES.txt'
+[0.678s] writing manifest file '../../../build/uf_ros_lib/uf_ros_lib.egg-info/SOURCES.txt'
+[0.678s] running build
+[0.678s] running build_py
+[0.678s] creating /home/ian/xarm_safety_firewall/build/uf_ros_lib/build
+[0.678s] creating /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib
+[0.678s] creating /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib
+[0.679s] copying uf_ros_lib/moveit_configs_builder.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib
+[0.679s] copying uf_ros_lib/parameter_descriptions.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib
+[0.679s] copying uf_ros_lib/uf_robot_utils.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib
+[0.679s] copying uf_ros_lib/__init__.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib
+[0.680s] creating /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions
+[0.680s] copying uf_ros_lib/substitutions/kinematics.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions
+[0.680s] copying uf_ros_lib/substitutions/joint_limits.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions
+[0.680s] copying uf_ros_lib/substitutions/common.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions
+[0.680s] copying uf_ros_lib/substitutions/planning_pipelines.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions
+[0.680s] copying uf_ros_lib/substitutions/controllers.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions
+[0.680s] copying uf_ros_lib/substitutions/__init__.py -> /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions
+[0.680s] running install
+[0.680s] running install_lib
+[0.681s] creating /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib
+[0.681s] creating /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions/kinematics.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions/joint_limits.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions/common.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions/planning_pipelines.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions/controllers.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/substitutions/__init__.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/moveit_configs_builder.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/parameter_descriptions.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/uf_robot_utils.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib
+[0.681s] copying /home/ian/xarm_safety_firewall/build/uf_ros_lib/build/lib/uf_ros_lib/__init__.py -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib
+[0.681s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions/kinematics.py to kinematics.cpython-310.pyc
+[0.682s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions/joint_limits.py to joint_limits.cpython-310.pyc
+[0.683s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions/common.py to common.cpython-310.pyc
+[0.683s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions/planning_pipelines.py to planning_pipelines.cpython-310.pyc
+[0.684s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions/controllers.py to controllers.cpython-310.pyc
+[0.685s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/substitutions/__init__.py to __init__.cpython-310.pyc
+[0.685s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/moveit_configs_builder.py to moveit_configs_builder.cpython-310.pyc
+[0.690s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/parameter_descriptions.py to parameter_descriptions.cpython-310.pyc
+[0.690s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/uf_robot_utils.py to uf_robot_utils.cpython-310.pyc
+[0.691s] byte-compiling /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib/__init__.py to __init__.cpython-310.pyc
+[0.691s] running install_data
+[0.691s] copying resource/uf_ros_lib -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/share/ament_index/resource_index/packages
+[0.691s] copying package.xml -> /home/ian/xarm_safety_firewall/install/uf_ros_lib/share/uf_ros_lib
+[0.691s] running install_egg_info
+[0.692s] Copying ../../../build/uf_ros_lib/uf_ros_lib.egg-info to /home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages/uf_ros_lib-0.0.0-py3.10.egg-info
+[0.692s] running install_scripts
+[0.703s] writing list of installed files to '/home/ian/xarm_safety_firewall/build/uf_ros_lib/install.log'
+[0.716s] Invoked command in '/home/ian/xarm_safety_firewall/src/xarm_ros2/uf_ros_lib' returned '0': PYTHONPATH=/home/ian/xarm_safety_firewall/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/uf_ros_lib build --build-base /home/ian/xarm_safety_firewall/build/uf_ros_lib/build install --record /home/ian/xarm_safety_firewall/build/uf_ros_lib/install.log --single-version-externally-managed install_data --force

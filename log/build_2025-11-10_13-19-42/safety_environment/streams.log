@@ -1,0 +1,29 @@
+[0.142s] Invoking command in '/home/ian/xarm_safety_firewall/build/safety_environment': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ian/xarm_safety_firewall/install/uf_ros_lib:/opt/ros/humble /usr/bin/cmake --build /home/ian/xarm_safety_firewall/build/safety_environment -- -j24 -l24
+[0.167s] Invoked command in '/home/ian/xarm_safety_firewall/build/safety_environment' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ian/xarm_safety_firewall/install/uf_ros_lib:/opt/ros/humble /usr/bin/cmake --build /home/ian/xarm_safety_firewall/build/safety_environment -- -j24 -l24
+[0.177s] Invoking command in '/home/ian/xarm_safety_firewall/build/safety_environment': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ian/xarm_safety_firewall/install/uf_ros_lib:/opt/ros/humble /usr/bin/cmake --install /home/ian/xarm_safety_firewall/build/safety_environment
+[0.178s] -- Install configuration: ""
+[0.179s] -- Execute custom install script
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/launch/spawn_xarm.launch.py
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/worlds/my_lab.world
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/models/bambu_printer/meshes/printer.stl
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/models/bambu_printer/model.config
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/models/bambu_printer/model.sdf
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/models/my_desk/meshes/desk.stl
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/models/my_desk/model.config
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/models/my_desk/model.sdf
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/ament_index/resource_index/package_run_dependencies/safety_environment
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/ament_index/resource_index/parent_prefix_path/safety_environment
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/environment/ament_prefix_path.sh
+[0.179s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/environment/ament_prefix_path.dsv
+[0.180s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/environment/path.sh
+[0.180s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/environment/path.dsv
+[0.180s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/local_setup.bash
+[0.180s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/local_setup.sh
+[0.180s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/local_setup.zsh
+[0.180s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/local_setup.dsv
+[0.180s] -- Symlinking: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/package.dsv
+[0.187s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/ament_index/resource_index/packages/safety_environment
+[0.187s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/cmake/safety_environmentConfig.cmake
+[0.187s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/cmake/safety_environmentConfig-version.cmake
+[0.187s] -- Up-to-date symlink: /home/ian/xarm_safety_firewall/install/safety_environment/share/safety_environment/package.xml
+[0.199s] Invoked command in '/home/ian/xarm_safety_firewall/build/safety_environment' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/ian/xarm_safety_firewall/install/uf_ros_lib:/opt/ros/humble /usr/bin/cmake --install /home/ian/xarm_safety_firewall/build/safety_environment

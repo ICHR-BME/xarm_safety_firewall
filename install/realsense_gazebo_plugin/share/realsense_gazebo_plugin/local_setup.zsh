@@ -1,0 +1,1 @@
+/home/ian/xarm_safety_firewall/build/realsense_gazebo_plugin/ament_cmake_environment_hooks/local_setup.zsh

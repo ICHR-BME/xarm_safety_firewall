@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "xarm_msgs__py",
+		"source" : "/home/ian/xarm_safety_firewall/build/xarm_msgs/xarm_msgs__py"
+	}
+}

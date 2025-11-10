@@ -1,0 +1,116 @@
+[0.010s] Invoking command in '/home/ian/xarm_safety_firewall/build/xarm_api': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ian/xarm_safety_firewall/src/xarm_ros2/xarm_api -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ian/xarm_safety_firewall/install/xarm_api
+[0.079s] -- The C compiler identification is GNU 11.4.0
+[0.129s] -- The CXX compiler identification is GNU 11.4.0
+[0.134s] -- Detecting C compiler ABI info
+[0.222s] -- Detecting C compiler ABI info - done
+[0.230s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.231s] -- Detecting C compile features
+[0.231s] -- Detecting C compile features - done
+[0.233s] -- Detecting CXX compiler ABI info
+[0.310s] -- Detecting CXX compiler ABI info - done
+[0.319s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.319s] -- Detecting CXX compile features
+[0.320s] -- Detecting CXX compile features - done
+[0.323s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.456s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.493s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.508s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.558s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.580s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.582s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.587s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.593s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.601s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.623s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.624s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.695s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.717s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.751s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.757s] -- Looking for pthread.h
+[0.832s] -- Looking for pthread.h - found
+[0.832s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.928s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.929s] -- Found Threads: TRUE  
+[0.965s] -- Found rclcpp_action: 16.0.15 (/opt/ros/humble/share/rclcpp_action/cmake)
+[0.989s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.005s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[1.029s] -- Found xarm_msgs: 0.0.0 (/home/ian/xarm_safety_firewall/install/xarm_msgs/share/xarm_msgs/cmake)
+[1.036s] -- Found xarm_sdk: 0.0.0 (/home/ian/xarm_safety_firewall/install/xarm_sdk/share/xarm_sdk/cmake)
+[1.047s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.049s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.049s] -- Configured cppcheck include dirs: /home/ian/xarm_safety_firewall/src/xarm_ros2/xarm_api/include
+[1.049s] -- Configured cppcheck exclude dirs and/or files: 
+[1.050s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.050s] -- Configured cpplint exclude dirs and/or files: 
+[1.050s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.050s] -- Added test 'lint_cmake' to check CMake code style
+[1.050s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.051s] -- Added test 'uncrustify' to check C / C++ code style
+[1.051s] -- Configured uncrustify additional arguments: 
+[1.051s] -- Added test 'xmllint' to check XML markup files
+[1.052s] -- Configuring done
+[1.068s] -- Generating done
+[1.075s] -- Build files have been written to: /home/ian/xarm_safety_firewall/build/xarm_api
+[1.081s] Invoked command in '/home/ian/xarm_safety_firewall/build/xarm_api' returned '0': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ian/xarm_safety_firewall/src/xarm_ros2/xarm_api -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ian/xarm_safety_firewall/install/xarm_api
+[1.082s] Invoking command in '/home/ian/xarm_safety_firewall/build/xarm_api': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ian/xarm_safety_firewall/build/xarm_api -- -j24 -l24
+[1.126s] [  7%] [32mBuilding CXX object CMakeFiles/test_robot_states.dir/test/test_robot_states.cpp.o[0m
+[1.127s] [ 15%] [32mBuilding CXX object CMakeFiles/xarm_ros_client.dir/src/xarm_ros_client.cpp.o[0m
+[1.128s] [ 23%] [32mBuilding CXX object CMakeFiles/xarm_ros_driver.dir/src/xarm_driver.cpp.o[0m
+[1.128s] [ 30%] [32mBuilding CXX object CMakeFiles/xarm_ros_driver.dir/src/xarm_driver_service.cpp.o[0m
+[8.502s] [ 38%] [32m[1mLinking CXX executable test_robot_states[0m
+[8.907s] [ 38%] Built target test_robot_states
+[13.790s] [ 46%] [32m[1mLinking CXX shared library libxarm_ros_client.so[0m
+[14.566s] [ 46%] Built target xarm_ros_client
+[14.579s] [ 53%] [32mBuilding CXX object CMakeFiles/test_xarm_velo_move.dir/test/test_xarm_velo_move.cpp.o[0m
+[14.581s] [ 61%] [32mBuilding CXX object CMakeFiles/test_xarm_ros_client.dir/test/test_xarm_ros_client.cpp.o[0m
+[17.599s] [ 69%] [32m[1mLinking CXX executable test_xarm_velo_move[0m
+[17.601s] [ 76%] [32m[1mLinking CXX executable test_xarm_ros_client[0m
+[17.927s] [ 76%] Built target test_xarm_ros_client
+[17.931s] [ 76%] Built target test_xarm_velo_move
+[20.494s] [ 84%] [32m[1mLinking CXX shared library libxarm_ros_driver.so[0m
+[21.862s] [ 84%] Built target xarm_ros_driver
+[21.878s] [ 92%] [32mBuilding CXX object CMakeFiles/xarm_driver_node.dir/src/xarm_driver_node.cpp.o[0m
+[24.387s] [100%] [32m[1mLinking CXX executable xarm_driver_node[0m
+[24.854s] [100%] Built target xarm_driver_node
+[24.864s] Invoked command in '/home/ian/xarm_safety_firewall/build/xarm_api' returned '0': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ian/xarm_safety_firewall/build/xarm_api -- -j24 -l24
+[24.866s] Invoking command in '/home/ian/xarm_safety_firewall/build/xarm_api': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ian/xarm_safety_firewall/build/xarm_api
+[24.873s] -- Install configuration: ""
+[24.873s] -- Execute custom install script
+[24.873s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/environment/library_path.sh
+[24.885s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/environment/library_path.dsv
+[24.895s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/include/xarm_api/visibility_control.h
+[24.905s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/include/xarm_api/xarm_driver.h
+[24.913s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/include/xarm_api/xarm_msgs.h
+[24.923s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/include/xarm_api/xarm_ros_client.h
+[24.934s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/lib/libxarm_ros_driver.so
+[24.946s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/lib/libxarm_ros_client.so
+[24.957s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/lib/xarm_api/xarm_driver_node
+[24.969s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/lib/xarm_api/test_xarm_ros_client
+[24.979s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/lib/xarm_api/test_xarm_velo_move
+[24.989s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/lib/xarm_api/test_robot_states
+[25.000s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api//launch/_robot_driver.launch.py
+[25.012s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api//launch/lib/robot_api_lib.py
+[25.023s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api//launch/lite6_driver.launch.py
+[25.033s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api//launch/uf850_driver.launch.py
+[25.044s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api//launch/xarm5_driver.launch.py
+[25.055s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api//launch/xarm6_driver.launch.py
+[25.066s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api//launch/xarm7_driver.launch.py
+[25.079s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api//config/xarm_params.yaml
+[25.090s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/ament_index/resource_index/package_run_dependencies/xarm_api
+[25.103s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/ament_index/resource_index/parent_prefix_path/xarm_api
+[25.114s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/environment/ament_prefix_path.sh
+[25.127s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/environment/ament_prefix_path.dsv
+[25.139s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/environment/path.sh
+[25.152s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/environment/path.dsv
+[25.158s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/local_setup.bash
+[25.165s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/local_setup.sh
+[25.174s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/local_setup.zsh
+[25.185s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/local_setup.dsv
+[25.199s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/package.dsv
+[25.210s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/ament_index/resource_index/packages/xarm_api
+[25.220s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/cmake/ament_cmake_export_libraries-extras.cmake
+[25.232s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/cmake/ament_cmake_export_include_directories-extras.cmake
+[25.243s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/cmake/xarm_apiConfig.cmake
+[25.252s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/cmake/xarm_apiConfig-version.cmake
+[25.262s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_api/share/xarm_api/package.xml
+[25.275s] Invoked command in '/home/ian/xarm_safety_firewall/build/xarm_api' returned '0': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ian/xarm_safety_firewall/build/xarm_api

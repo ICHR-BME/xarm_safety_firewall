@@ -1,0 +1,153 @@
+[0.024s] Invoking command in '/home/ian/xarm_safety_firewall/build/xarm_planner': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/home/ian/xarm_safety_firewall/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_gazebo/lib:/home/ian/xarm_safety_firewall/install/xarm_controller/lib:/home/ian/xarm_safety_firewall/install/xarm_api/lib:/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/ian/xarm_safety_firewall/build/uf_ros_lib:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/ian/xarm_safety_firewall/src/xarm_ros2/xarm_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ian/xarm_safety_firewall/install/xarm_planner
+[0.082s] -- The C compiler identification is GNU 11.4.0
+[0.139s] -- The CXX compiler identification is GNU 11.4.0
+[0.143s] -- Detecting C compiler ABI info
+[0.211s] -- Detecting C compiler ABI info - done
+[0.222s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.222s] -- Detecting C compile features
+[0.223s] -- Detecting C compile features - done
+[0.225s] -- Detecting CXX compiler ABI info
+[0.303s] -- Detecting CXX compiler ABI info - done
+[0.308s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.308s] -- Detecting CXX compile features
+[0.308s] -- Detecting CXX compile features - done
+[0.310s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.428s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.466s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.487s] -- Found moveit: 2.5.9 (/opt/ros/humble/share/moveit/cmake)
+[0.490s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[0.610s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[0.645s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.647s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.652s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.658s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.667s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.778s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.806s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[0.829s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.831s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.889s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.904s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.928s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.933s] -- Found Threads: TRUE  
+[0.960s] -- Found rclcpp_lifecycle: 16.0.15 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[0.973s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[1.036s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[1.056s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.056s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.133s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[1.151s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[1.165s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[1.181s] -- Found xarm_msgs: 0.0.0 (/home/ian/xarm_safety_firewall/install/xarm_msgs/share/xarm_msgs/cmake)
+[1.203s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.251s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.252s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.252s] -- Configured cppcheck include dirs: /home/ian/xarm_safety_firewall/src/xarm_ros2/xarm_planner/include
+[1.252s] -- Configured cppcheck exclude dirs and/or files: 
+[1.253s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.253s] -- Configured cpplint exclude dirs and/or files: 
+[1.253s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.254s] -- Added test 'lint_cmake' to check CMake code style
+[1.254s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.255s] -- Added test 'uncrustify' to check C / C++ code style
+[1.255s] -- Configured uncrustify additional arguments: 
+[1.255s] -- Added test 'xmllint' to check XML markup files
+[1.256s] -- Configuring done
+[1.312s] -- Generating done
+[1.335s] -- Build files have been written to: /home/ian/xarm_safety_firewall/build/xarm_planner
+[1.346s] Invoked command in '/home/ian/xarm_safety_firewall/build/xarm_planner' returned '0': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/home/ian/xarm_safety_firewall/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_gazebo/lib:/home/ian/xarm_safety_firewall/install/xarm_controller/lib:/home/ian/xarm_safety_firewall/install/xarm_api/lib:/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/ian/xarm_safety_firewall/build/uf_ros_lib:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/ian/xarm_safety_firewall/src/xarm_ros2/xarm_planner -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ian/xarm_safety_firewall/install/xarm_planner
+[1.346s] Invoking command in '/home/ian/xarm_safety_firewall/build/xarm_planner': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/home/ian/xarm_safety_firewall/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_gazebo/lib:/home/ian/xarm_safety_firewall/install/xarm_controller/lib:/home/ian/xarm_safety_firewall/install/xarm_api/lib:/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/ian/xarm_safety_firewall/build/uf_ros_lib:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ian/xarm_safety_firewall/build/xarm_planner -- -j24 -l24
+[1.381s] [  4%] [32mBuilding CXX object CMakeFiles/test_lite_gripper_realmove.dir/test/test_lite_gripper_realmove.cpp.o[0m
+[1.385s] [ 18%] [32mBuilding CXX object CMakeFiles/test_xarm_planner_client_pose.dir/test/test_xarm_planner_client_pose.cpp.o[0m
+[1.385s] [ 18%] [32mBuilding CXX object CMakeFiles/test_xarm_planner_client_joint.dir/test/test_xarm_planner_client_joint.cpp.o[0m
+[1.385s] [ 18%] [32mBuilding CXX object CMakeFiles/test_xarm_gripper_planner_client_joint.dir/test/test_xarm_gripper_planner_client_joint.cpp.o[0m
+[1.386s] [ 22%] [32mBuilding CXX object CMakeFiles/xarm_planner.dir/src/xarm_planner.cpp.o[0m
+[3.451s] [ 27%] [32m[1mLinking CXX executable test_lite_gripper_realmove[0m
+[3.587s] [ 27%] Built target test_lite_gripper_realmove
+[3.731s] [ 31%] [32m[1mLinking CXX executable test_xarm_planner_client_pose[0m
+[3.740s] [ 36%] [32m[1mLinking CXX executable test_xarm_gripper_planner_client_joint[0m
+[3.786s] [ 40%] [32m[1mLinking CXX executable test_xarm_planner_client_joint[0m
+[3.871s] [ 40%] Built target test_xarm_planner_client_pose
+[3.882s] [ 40%] Built target test_xarm_gripper_planner_client_joint
+[3.925s] [ 40%] Built target test_xarm_planner_client_joint
+[5.626s] [ 45%] [32m[1mLinking CXX shared library libxarm_planner.so[0m
+[5.737s] [ 45%] Built target xarm_planner
+[5.751s] [ 54%] [32mBuilding CXX object CMakeFiles/test_dual_xarm_planner_api_joint.dir/test/test_dual_xarm_planner_api_joint.cpp.o[0m
+[5.751s] [ 54%] [32mBuilding CXX object CMakeFiles/test_xarm_planner_api_joint.dir/test/test_xarm_planner_api_joint.cpp.o[0m
+[5.751s] [ 59%] [32mBuilding CXX object CMakeFiles/xarm_planner_node.dir/src/xarm_planner_node.cpp.o[0m
+[5.751s] [ 63%] [32mBuilding CXX object CMakeFiles/test_xarm_planner_api_pose.dir/test/test_xarm_planner_api_pose.cpp.o[0m
+[5.753s] [ 68%] [32mBuilding CXX object CMakeFiles/xarm_gripper_planner_node.dir/src/xarm_gripper_planner_node.cpp.o[0m
+[5.753s] [ 72%] [32mBuilding CXX object CMakeFiles/test_xarm_gripper_planner_api_joint.dir/test/test_xarm_gripper_planner_api_joint.cpp.o[0m
+[10.215s] [ 77%] [32m[1mLinking CXX executable test_xarm_planner_api_pose[0m
+[10.216s] [ 81%] [32m[1mLinking CXX executable test_xarm_gripper_planner_api_joint[0m
+[10.231s] [ 86%] [32m[1mLinking CXX executable test_dual_xarm_planner_api_joint[0m
+[10.237s] [ 90%] [32m[1mLinking CXX executable test_xarm_planner_api_joint[0m
+[10.415s] [ 90%] Built target test_xarm_planner_api_pose
+[10.415s] [ 90%] Built target test_xarm_gripper_planner_api_joint
+[10.416s] [ 90%] Built target test_dual_xarm_planner_api_joint
+[10.423s] [ 90%] Built target test_xarm_planner_api_joint
+[10.895s] [ 95%] [32m[1mLinking CXX executable xarm_gripper_planner_node[0m
+[11.099s] [ 95%] Built target xarm_gripper_planner_node
+[11.442s] [100%] [32m[1mLinking CXX executable xarm_planner_node[0m
+[11.690s] [100%] Built target xarm_planner_node
+[11.699s] Invoked command in '/home/ian/xarm_safety_firewall/build/xarm_planner' returned '0': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/home/ian/xarm_safety_firewall/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_gazebo/lib:/home/ian/xarm_safety_firewall/install/xarm_controller/lib:/home/ian/xarm_safety_firewall/install/xarm_api/lib:/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/ian/xarm_safety_firewall/build/uf_ros_lib:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ian/xarm_safety_firewall/build/xarm_planner -- -j24 -l24
+[11.701s] Invoking command in '/home/ian/xarm_safety_firewall/build/xarm_planner': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/home/ian/xarm_safety_firewall/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_gazebo/lib:/home/ian/xarm_safety_firewall/install/xarm_controller/lib:/home/ian/xarm_safety_firewall/install/xarm_api/lib:/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/ian/xarm_safety_firewall/build/uf_ros_lib:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ian/xarm_safety_firewall/build/xarm_planner
+[11.706s] -- Install configuration: ""
+[11.706s] -- Execute custom install script
+[11.707s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/include/xarm_planner/xarm_planner.h
+[11.712s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/libxarm_planner.so
+[11.718s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/xarm_planner_node
+[11.727s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/xarm_gripper_planner_node
+[11.738s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/test_xarm_planner_api_joint
+[11.750s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/test_dual_xarm_planner_api_joint
+[11.762s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/test_xarm_planner_api_pose
+[11.775s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/test_xarm_gripper_planner_api_joint
+[11.788s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/test_xarm_planner_client_joint
+[11.801s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/test_xarm_planner_client_pose
+[11.808s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/test_xarm_gripper_planner_client_joint
+[11.817s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/lib/xarm_planner/test_lite_gripper_realmove
+[11.825s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/_dual_robot_planner.launch.py
+[11.832s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/_robot_planner.launch.py
+[11.843s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/lite6_planner_fake.launch.py
+[11.854s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/lite6_planner_gazebo.launch.py
+[11.864s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/lite6_planner_realmove.launch.py
+[11.875s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/test_dual_xarm_planner_api_joint.launch.py
+[11.887s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/test_lite_gripper_realmove.launch.py
+[11.897s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/test_move_group.launch.py
+[11.908s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/test_xarm_gripper_planner_api_joint.launch.py
+[11.919s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/test_xarm_gripper_planner_client_joint.launch.py
+[11.930s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/test_xarm_planner_api_joint.launch.py
+[11.942s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/test_xarm_planner_api_pose.launch.py
+[11.954s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/test_xarm_planner_client_joint.launch.py
+[11.966s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/test_xarm_planner_client_pose.launch.py
+[11.979s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/uf850_planner_fake.launch.py
+[11.990s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/uf850_planner_gazebo.launch.py
+[12.001s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/uf850_planner_realmove.launch.py
+[12.013s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm5_planner_fake.launch.py
+[12.025s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm5_planner_gazebo.launch.py
+[12.036s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm5_planner_realmove.launch.py
+[12.048s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm6_planner_fake.launch.py
+[12.060s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm6_planner_gazebo.launch.py
+[12.072s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm6_planner_realmove.launch.py
+[12.084s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm7_mirror_planner_fake.launch.py
+[12.095s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm7_mirror_planner_gazebo.launch.py
+[12.108s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm7_mirror_planner_realmove.launch.py
+[12.121s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm7_planner_fake.launch.py
+[12.133s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm7_planner_gazebo.launch.py
+[12.145s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner//launch/xarm7_planner_realmove.launch.py
+[12.157s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/ament_index/resource_index/package_run_dependencies/xarm_planner
+[12.169s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/ament_index/resource_index/parent_prefix_path/xarm_planner
+[12.181s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/environment/ament_prefix_path.sh
+[12.193s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/environment/ament_prefix_path.dsv
+[12.205s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/environment/path.sh
+[12.216s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/environment/path.dsv
+[12.228s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/local_setup.bash
+[12.239s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/local_setup.sh
+[12.251s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/local_setup.zsh
+[12.263s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/local_setup.dsv
+[12.274s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/package.dsv
+[12.286s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/ament_index/resource_index/packages/xarm_planner
+[12.297s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/cmake/xarm_plannerConfig.cmake
+[12.308s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/cmake/xarm_plannerConfig-version.cmake
+[12.321s] -- Symlinking: /home/ian/xarm_safety_firewall/install/xarm_planner/share/xarm_planner/package.xml
+[12.337s] Invoked command in '/home/ian/xarm_safety_firewall/build/xarm_planner' returned '0': AMENT_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/home/ian/xarm_safety_firewall/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ian/xarm_safety_firewall/install/xarm_moveit_config:/home/ian/xarm_safety_firewall/install/xarm_gazebo:/home/ian/xarm_safety_firewall/install/xarm_controller:/home/ian/xarm_safety_firewall/install/xarm_api:/home/ian/xarm_safety_firewall/install/xarm_sdk:/home/ian/xarm_safety_firewall/install/xarm_msgs:/home/ian/xarm_safety_firewall/install/xarm_description:/opt/ros/humble LD_LIBRARY_PATH=/home/ian/xarm_safety_firewall/install/xarm_gazebo/lib:/home/ian/xarm_safety_firewall/install/xarm_controller/lib:/home/ian/xarm_safety_firewall/install/xarm_api/lib:/home/ian/xarm_safety_firewall/install/xarm_sdk/lib:/home/ian/xarm_safety_firewall/install/xarm_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ian/xarm_safety_firewall/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/ian/xarm_safety_firewall/build/uf_ros_lib:/home/ian/xarm_safety_firewall/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ian/xarm_safety_firewall/build/xarm_planner

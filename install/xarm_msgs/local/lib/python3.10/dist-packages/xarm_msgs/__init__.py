@@ -1,0 +1,1 @@
+/home/ian/xarm_safety_firewall/build/xarm_msgs/rosidl_generator_py/xarm_msgs/__init__.py

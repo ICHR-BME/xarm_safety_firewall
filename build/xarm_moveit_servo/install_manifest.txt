@@ -1,0 +1,2 @@
+/home/ian/xarm_safety_firewall/install/xarm_moveit_servo/lib/libxarm_joystick_input.so
+/home/ian/xarm_safety_firewall/install/xarm_moveit_servo/lib/xarm_moveit_servo/xarm_keyboard_input

@@ -1,0 +1,1 @@
+/home/ian/xarm_safety_firewall/build/xarm_moveit_config/ament_cmake_environment_hooks/local_setup.sh
